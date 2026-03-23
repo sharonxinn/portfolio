@@ -1,0 +1,9 @@
+Create an /images/ folder in your project root
+Add photos with these names:
+manufacturing-1.jpg, manufacturing-2.jpg, manufacturing-3.jpg
+cryptocurrency-1.jpg, cryptocurrency-2.jpg, cryptocurrency-3.jpg
+scholarship-1.jpg, scholarship-2.jpg, scholarship-3.jpg
+healthcare-1.jpg, healthcare-2.jpg, healthcare-3.jpg
+data-cleaning-1.jpg, data-cleaning-2.jpg, data-cleaning-3.jpg
+queue-1.jpg, queue-2.jpg, queue-3.jpg
+bike-sales-1.jpg, bike-sales-2.jpg, bike-sales-3.jpg
