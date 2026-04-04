@@ -18,7 +18,7 @@ const PERSONAL = {
   github: "sharonxinn",
   linkedin: "mui-rui-xin-b5723a287",
   location: "Muar, Johor",
-  statement: (<><span style={{ background: "linear-gradient(135deg, #fbbf24, #f97316)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", fontWeight: 700 }}>Year 2 Data Science undergraduate</span> with expertise in data analytics, machine learning, and visualization. Skilled in Python, SQL, Power BI, Tableau, and Oracle Database. I've built data-driven projects and interactive dashboards. <span style={{ background: "linear-gradient(135deg, #7C3AED, #a855f7)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", fontWeight: 700 }}>Seeking a 3-month internship from 6 July – 23 October 2026</span>.</>)
+  statement: (<><span style={{ background: "linear-gradient(135deg, #fbbf24, #f97316)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", fontWeight: 700 }}>Year 2 Data Science undergraduate</span> with expertise in data analytics, machine learning, and visualization. Skilled in Python, SQL, Power BI, Tableau, and Oracle Database. I've built data-driven projects and interactive dashboards. <span style={{ background: "linear-gradient(135deg, #7C3AED, #a855f7)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", fontWeight: 700 }}>Seeking a 3-month internship from July –October 2026</span>.</>)
 };
 
 const EDUCATION = [
